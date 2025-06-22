@@ -1,9 +1,13 @@
 import logo from './logo.svg';
 import './App.css';
+import UserInfoContext from './context/user-info-context.js';
 
 function App() {
+  const userInfo = {username: "Admin", isAdmin: true};
   return (
-    <div></div>
+    <UserInfoContext.Provider value={userInfo}>
+
+    </UserInfoContext.Provider>
   );
 }
 
